@@ -1,0 +1,17 @@
+{
+  "name": "openclaudeeditprompt",
+  "version": "1.0.0",
+  "description": "OpenClaudeEditPrompt: Build the perfect Claude prompt for any video editing task, with output format locked. In simple words: describe your editing goal and copy a prompt that gets usable plans from Claude. Free open-source tool + Claude AI Video Editing ebook: earnwithskill.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://earnwithskill.alltoolfree.site/product/claude-video-editing",
+  "keywords": [
+    "claude prompt generator",
+    "video editing prompt",
+    "ai editing prompt pack"
+  ]
+}
